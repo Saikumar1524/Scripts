@@ -18,7 +18,7 @@ db.surveyForms.insertOne({
             { type: "rating", name: "leakages", title: "Leakages", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
             { type: "rating", name: "pestControl", title: "Pest Control", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
             { type: "rating", name: "security", title: "Security", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
-            { type: "rating", name: "eventsAndPromotions", title: "Advt. and events & Promotions", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
+            { type: "rating", name: "eventsAndPromotions", title: "Advt. and events & Promotion", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
             { type: "rating", name: "mallMusic", title: "Mall Music", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
             { type: "rating", name: "supportToIncreaseSales", title: "Support to increase your sales", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
             { type: "rating", name: "liftAndEscalators", title: "Lift & Escalators", rateType: "smileys", scaleColorMode: "colored", displayMode: "buttons", isRequired: true },
