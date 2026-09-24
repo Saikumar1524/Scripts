@@ -1,0 +1,457 @@
+db.surveyForms.insertOne({
+    form: {
+      title: "RSI Form for One National Park",
+      description:"We value your feedback. Please rate each item and share any comments.",
+      logo: "https://ddn8h90hpzsuv.cloudfront.net/upload%2FThe%20One%20National%20Park%20-%20Chennai%2F6b17f02a-3566-4e29-a8b2-15dcd4f74f71_ONP%20Logo-Gold.jpg",
+      logoWidth: "200px",
+      completedHtml: "<h3>Thank you for your feedback</h3>",
+      showQuestionNumbers: true,
+      pages: [
+        {
+          name: "RSI Form for One National Park",
+          elements: [
+            {
+              type: "panel",
+              name: "sectionAOverallExperience",
+              title: "Section A: Overall Experience",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallExperienceAtOneNationalPark",
+                  title: "How would you rate your overall experience at The One National Park?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "comment",
+                  name: "commentsOrSuggestionsRegardingYourOverallExperience",
+                  title: "Comments or suggestions regarding your overall experience",
+                  isRequired: true,
+                },
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionBAccessFacilitiesParking",
+              title: "Section B: Access, Facilities & Parking",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "easeOfAccessMovementAndConvenience",
+                  title: "How would you rate the ease of access, movement, and convenience within the premises, including entry gates, lobbies, and service areas?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "availabilityAndManagementOfParkingFacilities",
+                  title: "How would you rate the availability, management, and convenience of parking facilities?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "comment",
+                  name: "commentsOrSuggestionsRegardingAccessAndParkingFacilities",
+                  title: "Comments or suggestions regarding access and parking facilities",
+                  isRequired: true,
+                }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionCSecuritySafety",
+              title: "Section C: Security & Safety",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "clarityAndAdequacyOfEmergencyPreparednessAndSafetyMeasures",
+                  title: "How would you rate the clarity and adequacy of emergency preparedness and safety measures?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "overallPlanningAndExecutionOfMockDrill",
+                  title: "How would you rate the overall planning and execution of the Mock Drill?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithCommunicationAndInstructionsProvidedBeforeAndDuringMockDrill",
+                  title:
+                  "How satisfied were you with the communication and instructions provided before and during the Mock Drill?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "comment",
+                  name: "commentsOrSuggestionsRegardingSecurityAndSafety",
+                  title:
+                  "comments or suggestions to help us improve future Mock Drills and emergency preparedness.",
+                  isRequired: true,
+                }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionDBuildingOperationsAmenities",
+              title: "Section D: Building Operations & Amenities",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallCleanlinessAndAppearanceOfBuildingFaçade",
+                  title: "How would you rate the overall cleanliness and appearance of the building façade?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "frequencyAndQualityOfFaçadeCleaningAndMaintenance",
+                  title: "How satisfied are you with the frequency and quality of façade cleaning and maintenance?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "cleanlinessOfCommonAreasEntrancesLobbiesAndSharedBuildingSpaces",
+                  title:
+                  "How would you rate the overall cleanliness of common areas, entrances, lobbies, and other shared building spaces?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "comment",
+                  name: "commentsOrSuggestionsRegardingBuildingOperationsAndAmenities",
+                  title:
+                  "comments or suggestions regarding façade maintenance, building cleanliness, or areas that require improvement.",
+                  isRequired: true,
+                }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionECommunicationCoordination",
+              title: "Section E: Communication & Coordination",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallCommunicationAndCoordinationProvidedByBuildingManagement",
+                  title: "How would you rate the overall communication and coordination provided by the Building Management?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithResponseTimeAndClarityOfCommunication",
+                  title: "How satisfied are you with the response time and clarity of communication through emails and telephonic interactions?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "effectivenessOfInformationSharingAndCoordinationWithBuildingManagement",
+                  title:
+                  "How effectively does the team keep you informed about building updates, notices, maintenance activities, and other important communications?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "comment",
+                  name: "commentsOrSuggestionsRegardingCommunicationAndCoordination",
+                  title:
+                  "comments or suggestions to help us improve our communication and coordination.",
+                  isRequired: true,
+                }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionFFinanceAccountsSupport",
+              title: "Section F: Finance & Accounts Support",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "responsivenessOfFinanceAccountsTeamToYourQueries",
+                  title:
+                  "How would you rate the responsiveness of the Finance & Accounts team to your queries?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                    type: "rating",
+                    name: "clarityAndAccuracyOfFinancialCommunication",
+                    title:
+                    "How satisfied are you with the clarity and accuracy of financial communication, including invoices, CAM charges, rent, and other applicable charges?",
+                    rateType: "smileys",
+                    scaleColorMode: "colored",
+                    displayMode: "buttons",
+                    isRequired: true,
+                  },
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionGEngineeringMaintenanceSupport",
+              title: "Section G: Engineering & Maintenance Support",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "responsivenessOfEngineeringTeamToMaintenanceConcerns",
+                  title:
+                  "How would you rate the responsiveness of the Engineering team to maintenance-related concerns?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                    type: "rating",
+                    name: "turnaroundTimeForResolvingEngineeringMaintenanceIssues",
+                    title:
+                    "How satisfied are you with the turnaround time for resolving engineering/maintenance issues?",
+                    rateType: "smileys",
+                    scaleColorMode: "colored",
+                    displayMode: "buttons",
+                    isRequired: true,
+                },
+                {
+                    type: "rating",
+                    name: "effectivenessOfUpdateCommunicationUntilIssueResolution",
+                    title:
+                    "How effectively are updates provided until the issue is completely resolved?",
+                    rateType: "smileys",
+                    scaleColorMode: "colored",
+                    displayMode: "buttons",
+                    isRequired: true,
+                },
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionHTenantEngagement",
+              title: "Section H: Tenant Engagement",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallClientEngagementInitiativesOrganisedByBuildingManagementCRMTeam",
+                  title: "How would you rate the overall client engagement initiatives organised by the Building Management/CRM team ?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "effectivenessOfCommunicationAndCoordinationForClientEngagementActivities",
+                  title: "How would you rate the communication and coordination for client engagement activities, including invitations, registrations, and event arrangements?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                    type: "comment",
+                    name: "commentsOrSuggestionsRegardingTenantEngagement",
+                    title: "What tenant engagement activities would you like to see more often?",
+                    isRequired: true,
+                  }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionICafeteriaFbExperience",
+              title: "Section I: Cafeteria & F&B Experience",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallQualityAndTasteOfFoodServedInTheCafeteria",
+                  title: "How would you rate the overall quality and taste of the food served?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithVarietyAndValueOfferedAcrossBreakfastAndLunchSelections",
+                  title: "How satisfied are you with the variety and value offered across our breakfast and lunch selections?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "overallSatisfactionWithServiceAndAmbienceInTheCafeteria",
+                  title: "How would you rate your overall cafeteria experience, including service, ambience, cleanliness, and convenience?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithGrabAndGoExperience",
+                  title: "How satisfied are you with the Grab & Go experience, including product range, freshness, pricing, and availability?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionJPreFitOutOnboardingExperience",
+              title: "Section J: Pre Fit Out  & Onboarding Experience",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "effectivenessOfPreFitOutKickOffMeetingAndClarityOfInformationShared",
+                  title: "How would you rate the effectiveness of the Pre-Fit-Out Kick-Off Meeting and the clarity of the information shared regarding the fit-out process?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "clarityAndUsefulnessOfBuildingFitOutGuidelinesAndCoordinationSupportDuringFitOutWork",
+                  title: "How would you rate the clarity and usefulness of the Building Fit-Out Guidelines and the coordination/support provided by the team during the fit-out work?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithCoordinationBetweenFitOutTeamContractorsAndBuildingManagementTeam",
+                  title: "How would you rate the coordination between your fit-out team, contractors, and the Building Management team throughout the project?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "satisfactionWithCommunicationOfBuildingGuidelinesAccessProceduresWorkTimingsSafetyRequirementsAndOtherFitOutRelatedProtocols",
+                  title: "How satisfied are you with the communication of building guidelines, access procedures, work timings, safety requirements, and other fit-out-related protocols?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                  type: "rating",
+                  name: "overallSatisfactionWithClientWelcomeAndOnboardingProcess",
+                  title: "How would you rate your overall experience with the client welcome and onboarding process?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                }
+              ],
+            },
+            {
+              type: "panel",
+              name: "sectionKStrategicFeedback",
+              title: "Section K: Overall Recommendation & Suggestions",
+              showQuestionNumbers: "onpanel",
+              elements: [
+                {
+                  type: "rating",
+                  name: "overallLikelihoodToRecommendTheOneNationalParkToAnotherOrganization",
+                  title: "Based on your experience, how likely are you to recommend The One National Park to another organization?",
+                  rateType: "smileys",
+                  scaleColorMode: "colored",
+                  displayMode: "buttons",
+                  isRequired: true,
+                },
+                {
+                    type: "comment",
+                    name: "oneAreaWhereYouFeelTheOneNationalParkCanImprove",
+                    title: "What is one area where you feel The One National Park can improve?",
+                    isRequired: true,
+                },
+                {
+                    type: "comment",
+                    name: "oneThingYouWouldLikeUsToContinueDoing",
+                    title: "What is one thing you would like us to continue doing?",
+                    isRequired: true,
+                },
+                {
+                    type: "comment",
+                    name: "additionalCommentsOrSuggestionsToHelpUsImproveYourExperience",
+                    title: "Additional comments or suggestions to help us improve your experience",
+                    isRequired: true,
+                }
+              ],
+            },
+            {
+                type: "panel",
+                name: "sectionLTenantDetails",
+                title: "Section L: Tenant Details",
+                showQuestionNumbers: "onpanel",
+                elements: [
+                  {
+                      type: "comment",
+                      name: "companyName",
+                      title: "Company Name",
+                      isRequired: true,
+                  },
+                  {
+                      type: "comment",
+                      name: "emailAddress",
+                      title: "Email Address",
+                      isRequired: true,
+                  }
+                ],
+              },
+            ],
+        },
+      ],
+    },
+    organization: new ObjectId("6a70141976812331977dd469"),
+    createdBy: new ObjectId("6a82a5b8171d320f9ec5bcec"),
+    uid: "2",
+    createdAt: new Date(),
+    updatedAt: new Date(),
+  });
+  
