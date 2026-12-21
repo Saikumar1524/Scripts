@@ -1,9 +1,7 @@
 
 const orgIds = [
-  ObjectId("67ece06b1bb7267e46c0a707"), //PARAGON - AGH
-  ObjectId("66ec1afc4250b07de55d9607"), //Mall of Millennium 
-  ObjectId("678f7484eb5bdb23e92f7a2c"), //Fountain Head Towers 
-  ObjectId("660a86636bd5a4556cab3f3f") //Phoenix Avenue of Stars
+  ObjectId("678f746feb5bdb23e92f7007"),
+
 ];
 
 const filter = {
